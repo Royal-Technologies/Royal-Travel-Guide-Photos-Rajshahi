@@ -1,29 +1,7 @@
 {
  "repo": "Royal-Travel-Guide-Photos-Rajshahi",
- "count": 205,
+ "count": 188,
  "entries": [
-  {
-   "entry_id": "h002139",
-   "wp_id": "1880",
-   "type": "hotels",
-   "slug": "natore-circuit-house",
-   "district": "Natore",
-   "division": "Rajshahi",
-   "image_no": 1,
-   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
-   "path_large": "hotels/natore/natore-circuit-house/01-1200.webp",
-   "path_thumb": "hotels/natore/natore-circuit-house/01-600.webp",
-   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/natore/natore-circuit-house/01-1200.webp",
-   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/natore/natore-circuit-house/01-600.webp",
-   "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Syeda_Rizwana_Hasan_Environmental_Protection_Discussions_Natore_Circuit_House_2025-05-19_%28PID-0001813%29.jpg/1280px-Syeda_Rizwana_Hasan_Environmental_Protection_Discussions_Natore_Circuit_House_2025-05-19_%28PID-0001813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "source_domain": "thumb.wikimedia.org",
-   "license": "Public domain",
-   "credit": "Press Information Department",
-   "credit_url": "https://commons.wikimedia.org/wiki/File:Syeda_Rizwana_Hasan_Environmental_Protection_Discussions_Natore_Circuit_House_2025-05-19_(PID-0001813).jpg",
-   "alt_bn": "",
-   "width": "1200",
-   "height": "797"
-  },
   {
    "entry_id": "h002140",
    "wp_id": "1881",
@@ -47,182 +25,6 @@
    "height": "797"
   },
   {
-   "entry_id": "h002141",
-   "wp_id": "1882",
-   "type": "hotels",
-   "slug": "natore-zila-parishad-dak-bungalow-natore",
-   "district": "Natore",
-   "division": "Rajshahi",
-   "image_no": 1,
-   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
-   "path_large": "hotels/natore/natore-zila-parishad-dak-bungalow-natore/01-1200.webp",
-   "path_thumb": "hotels/natore/natore-zila-parishad-dak-bungalow-natore/01-600.webp",
-   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/natore/natore-zila-parishad-dak-bungalow-natore/01-1200.webp",
-   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/natore/natore-zila-parishad-dak-bungalow-natore/01-600.webp",
-   "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/%E0%A6%AC%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%B0_%E0%A6%85%E0%A6%B2%E0%A6%82%E0%A6%95%E0%A6%BE%E0%A6%B0.jpg/1280px-%E0%A6%AC%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%B0_%E0%A6%85%E0%A6%B2%E0%A6%82%E0%A6%95%E0%A6%BE%E0%A6%B0.jpg?utm_source=bn.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "source_domain": "thumb.wikimedia.org",
-   "license": "CC BY-SA 4.0",
-   "credit": "Aurnob999",
-   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%B0_%E0%A6%85%E0%A6%B2%E0%A6%82%E0%A6%95%E0%A6%BE%E0%A6%B0.jpg",
-   "alt_bn": "",
-   "width": "1200",
-   "height": "900"
-  },
-  {
-   "entry_id": "h002177",
-   "wp_id": "1920",
-   "type": "hotels",
-   "slug": "naogaon-circuit-house",
-   "district": "Naogaon",
-   "division": "Rajshahi",
-   "image_no": 1,
-   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
-   "path_large": "hotels/naogaon/naogaon-circuit-house/01-1200.webp",
-   "path_thumb": "hotels/naogaon/naogaon-circuit-house/01-600.webp",
-   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/naogaon/naogaon-circuit-house/01-1200.webp",
-   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/naogaon/naogaon-circuit-house/01-600.webp",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Hasan_Mahmud_exchanges_views_with_journalists_Naogaon_Circuit_House_2022-03-31_%28PID-0023783%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source_domain": "upload.wikimedia.org",
-   "license": "Public domain",
-   "credit": "Press Information Department",
-   "credit_url": "https://commons.wikimedia.org/wiki/File:Hasan_Mahmud_exchanges_views_with_journalists_Naogaon_Circuit_House_2022-03-31_(PID-0023783).jpg",
-   "alt_bn": "নওগাঁ সার্কিট হাউস",
-   "width": "1200",
-   "height": "556"
-  },
-  {
-   "entry_id": "h002177",
-   "wp_id": "1920",
-   "type": "hotels",
-   "slug": "naogaon-circuit-house",
-   "district": "Naogaon",
-   "division": "Rajshahi",
-   "image_no": 2,
-   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
-   "path_large": "hotels/naogaon/naogaon-circuit-house/02-1200.webp",
-   "path_thumb": "hotels/naogaon/naogaon-circuit-house/02-600.webp",
-   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/naogaon/naogaon-circuit-house/02-1200.webp",
-   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/naogaon/naogaon-circuit-house/02-600.webp",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Sadhon_Chandra_Majumder_Addressing_Journalists_Naogaon_Circuit_House_Regarding_Boro_Procurement_Drive_2024-05-02_%28PID-0008831%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source_domain": "upload.wikimedia.org",
-   "license": "Public domain",
-   "credit": "Press Information Department",
-   "credit_url": "https://commons.wikimedia.org/wiki/File:Sadhon_Chandra_Majumder_Addressing_Journalists_Naogaon_Circuit_House_Regarding_Boro_Procurement_Drive_2024-05-02_(PID-0008831).jpg",
-   "alt_bn": "নওগাঁ সার্কিট হাউস",
-   "width": "1200",
-   "height": "672"
-  },
-  {
-   "entry_id": "h002177",
-   "wp_id": "1920",
-   "type": "hotels",
-   "slug": "naogaon-circuit-house",
-   "district": "Naogaon",
-   "division": "Rajshahi",
-   "image_no": 3,
-   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
-   "path_large": "hotels/naogaon/naogaon-circuit-house/03-1200.webp",
-   "path_thumb": "hotels/naogaon/naogaon-circuit-house/03-600.webp",
-   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/naogaon/naogaon-circuit-house/03-1200.webp",
-   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/naogaon/naogaon-circuit-house/03-600.webp",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Food_Minister_Sadhan_Chandra_Majumder_speaking_at_Iftar_and_doa_mahfil%2C_Naogaon_Circuit_House%2C_2022-04-22_%28PID-0023498%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source_domain": "upload.wikimedia.org",
-   "license": "Public domain",
-   "credit": "Press Information Department",
-   "credit_url": "https://commons.wikimedia.org/wiki/File:Food_Minister_Sadhan_Chandra_Majumder_speaking_at_Iftar_and_doa_mahfil,_Naogaon_Circuit_House,_2022-04-22_(PID-0023498).jpg",
-   "alt_bn": "নওগাঁ সার্কিট হাউস",
-   "width": "1200",
-   "height": "1054"
-  },
-  {
-   "entry_id": "h002186",
-   "wp_id": "1930",
-   "type": "hotels",
-   "slug": "pabna-circuit-house",
-   "district": "Pabna",
-   "division": "Rajshahi",
-   "image_no": 1,
-   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
-   "path_large": "hotels/pabna/pabna-circuit-house/01-1200.webp",
-   "path_thumb": "hotels/pabna/pabna-circuit-house/01-600.webp",
-   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/pabna/pabna-circuit-house/01-1200.webp",
-   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/pabna/pabna-circuit-house/01-600.webp",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Mohammed_Shahabuddin_Pabna_Circuit_House_interaction_with_journalists_2023-09-27_%28PID-0013439%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source_domain": "upload.wikimedia.org",
-   "license": "Public domain",
-   "credit": "Press Information Department",
-   "credit_url": "https://commons.wikimedia.org/wiki/File:Mohammed_Shahabuddin_Pabna_Circuit_House_interaction_with_journalists_2023-09-27_(PID-0013439).jpg",
-   "alt_bn": "পাবনা সার্কিট হাউস",
-   "width": "1200",
-   "height": "454"
-  },
-  {
-   "entry_id": "h002186",
-   "wp_id": "1930",
-   "type": "hotels",
-   "slug": "pabna-circuit-house",
-   "district": "Pabna",
-   "division": "Rajshahi",
-   "image_no": 2,
-   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
-   "path_large": "hotels/pabna/pabna-circuit-house/02-1200.webp",
-   "path_thumb": "hotels/pabna/pabna-circuit-house/02-600.webp",
-   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/pabna/pabna-circuit-house/02-1200.webp",
-   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/pabna/pabna-circuit-house/02-600.webp",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/2026-03-30_President_Md._Shahabuddin_meets_Pabna_Chamber_of_Commerce_and_Industry_leaders_at_Pabna_Circuit_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source_domain": "upload.wikimedia.org",
-   "license": "Public domain",
-   "credit": "Press Information Department",
-   "credit_url": "https://commons.wikimedia.org/wiki/File:2026-03-30_President_Md._Shahabuddin_meets_Pabna_Chamber_of_Commerce_and_Industry_leaders_at_Pabna_Circuit_House.jpg",
-   "alt_bn": "পাবনা সার্কিট হাউস",
-   "width": "1200",
-   "height": "756"
-  },
-  {
-   "entry_id": "h002186",
-   "wp_id": "1930",
-   "type": "hotels",
-   "slug": "pabna-circuit-house",
-   "district": "Pabna",
-   "division": "Rajshahi",
-   "image_no": 3,
-   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
-   "path_large": "hotels/pabna/pabna-circuit-house/03-1200.webp",
-   "path_thumb": "hotels/pabna/pabna-circuit-house/03-600.webp",
-   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/pabna/pabna-circuit-house/03-1200.webp",
-   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/pabna/pabna-circuit-house/03-600.webp",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Md_Sahabuddin_greets_Pabna_public_representatives_with_wife_Dr_Rebeca_Sultana_at_Pabna_Circuit_House_2024-01-16_%28PID-0011320%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source_domain": "upload.wikimedia.org",
-   "license": "Public domain",
-   "credit": "Press Information Department",
-   "credit_url": "https://commons.wikimedia.org/wiki/File:Md_Sahabuddin_greets_Pabna_public_representatives_with_wife_Dr_Rebeca_Sultana_at_Pabna_Circuit_House_2024-01-16_(PID-0011320).jpg",
-   "alt_bn": "পাবনা সার্কিট হাউস",
-   "width": "1200",
-   "height": "780"
-  },
-  {
-   "entry_id": "h002186",
-   "wp_id": "1930",
-   "type": "hotels",
-   "slug": "pabna-circuit-house",
-   "district": "Pabna",
-   "division": "Rajshahi",
-   "image_no": 4,
-   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
-   "path_large": "hotels/pabna/pabna-circuit-house/04-1200.webp",
-   "path_thumb": "hotels/pabna/pabna-circuit-house/04-600.webp",
-   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/pabna/pabna-circuit-house/04-1200.webp",
-   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/pabna/pabna-circuit-house/04-600.webp",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Nurjahan_Begum%2C_Health_and_Family_Welfare_Advisor%2C_briefing_journalists_on_2026_Referendum%2C_Pabna_Circuit_House%2C_2026-01-19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source_domain": "upload.wikimedia.org",
-   "license": "Public domain",
-   "credit": "Press Information Department",
-   "credit_url": "https://commons.wikimedia.org/wiki/File:Nurjahan_Begum,_Health_and_Family_Welfare_Advisor,_briefing_journalists_on_2026_Referendum,_Pabna_Circuit_House,_2026-01-19.jpg",
-   "alt_bn": "পাবনা সার্কিট হাউস",
-   "width": "1200",
-   "height": "796"
-  },
-  {
    "entry_id": "h002241",
    "wp_id": "1986",
    "type": "hotels",
@@ -241,52 +43,8 @@
    "credit": "RockyMasum",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Rajshahi_Circuit_House,_Rajshahi.jpg",
    "alt_bn": "রাজশাহী সার্কিট হাউস",
-   "width": 1200,
-   "height": 900
-  },
-  {
-   "entry_id": "h002281",
-   "wp_id": "2030",
-   "type": "hotels",
-   "slug": "sirajganj-circuit-house",
-   "district": "Sirajganj",
-   "division": "Rajshahi",
-   "image_no": 1,
-   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
-   "path_large": "hotels/sirajganj/sirajganj-circuit-house/01-1200.webp",
-   "path_thumb": "hotels/sirajganj/sirajganj-circuit-house/01-600.webp",
-   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/sirajganj/sirajganj-circuit-house/01-1200.webp",
-   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/sirajganj/sirajganj-circuit-house/01-600.webp",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/M._A._Muhit_delivering_keynote_address_at_District_Health_Planning_workshop_in_Sirajganj_Circuit_House_2026-11-12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source_domain": "upload.wikimedia.org",
-   "license": "Public domain",
-   "credit": "Press Information Department",
-   "credit_url": "https://commons.wikimedia.org/wiki/File:M._A._Muhit_delivering_keynote_address_at_District_Health_Planning_workshop_in_Sirajganj_Circuit_House_2026-11-12.jpg",
-   "alt_bn": "সিরাজগঞ্জ সার্কিট হাউস",
-   "width": "767",
-   "height": "430"
-  },
-  {
-   "entry_id": "h002528",
-   "wp_id": "2311",
-   "type": "hotels",
-   "slug": "hotel-earth-joypurhat",
-   "district": "Joypurhat",
-   "division": "Rajshahi",
-   "image_no": 1,
-   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
-   "path_large": "hotels/joypurhat/hotel-earth-joypurhat/01-1200.webp",
-   "path_thumb": "hotels/joypurhat/hotel-earth-joypurhat/01-600.webp",
-   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/joypurhat/hotel-earth-joypurhat/01-1200.webp",
-   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/joypurhat/hotel-earth-joypurhat/01-600.webp",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/1972_CPA_4112.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "source_domain": "upload.wikimedia.org",
-   "license": "Public domain",
-   "credit": "USSR Post",
-   "credit_url": "https://commons.wikimedia.org/wiki/File:1972_CPA_4112.jpg",
-   "alt_bn": "",
    "width": "1200",
-   "height": "855"
+   "height": "900"
   },
   {
    "entry_id": "h004070",
@@ -329,8 +87,8 @@
    "credit": "Afifa Afrin",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Mahasthangarh,_Bogra,_September_2016_08.jpg",
    "alt_bn": "মহাস্থানগড়",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000008",
@@ -769,8 +527,8 @@
    "credit": "Najmul Huda",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A6%A6%E0%A6%BF%E0%A6%95_%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87_%E0%A6%9A%E0%A7%8B%E0%A6%96%E0%A7%87_%E0%A6%AA%E0%A6%A1%E0%A6%BC%E0%A7%87_%E0%A6%86%E0%A6%97%E0%A6%BE%E0%A6%9B%E0%A6%BE%E0%A6%B0_%E0%A6%89%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE_%E0%A6%86%E0%A6%B0_%E0%A6%AE%E0%A6%BE%E0%A6%9D%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A7%87_%E0%A6%A8%E0%A7%80%E0%A6%B0%E0%A6%AC_%E0%A6%B2%E0%A6%BE%E0%A6%9C%E0%A7%81%E0%A6%95_%E0%A6%AC%E0%A7%8C%E0%A6%B0_%E0%A6%AE%E0%A6%A4%E0%A7%8B_%E0%A6%AC%E0%A6%B2%E0%A6%BF%E0%A6%B9%E0%A6%BE%E0%A6%B0_%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF.jpg",
    "alt_bn": "বলিহার রাজবাড়ি",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "p000092",
@@ -901,8 +659,8 @@
    "credit": "Rangan Datta Wiki",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Bihar_Dhap_8.jpg",
    "alt_bn": "বিহার ধাপ",
-   "width": 1200,
-   "height": 795
+   "width": "1200",
+   "height": "795"
   },
   {
    "entry_id": "p000140",
@@ -1033,8 +791,8 @@
    "credit": "Shahnoor Habib Munmun",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Chalan_Beel_Natore_Bangladesh_(7).JPG",
    "alt_bn": "চলন বিল",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000179",
@@ -1099,8 +857,8 @@
    "credit": "Rangan Datta Wiki",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Choto_Sona_Masjid_Board_1.jpg",
    "alt_bn": "ছোট সোনা মসজিদ",
-   "width": 1200,
-   "height": 901
+   "width": "1200",
+   "height": "901"
   },
   {
    "entry_id": "p000200",
@@ -1253,8 +1011,8 @@
    "credit": "Kryesmin",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Topiary_at_Green_Valley_Park,_Lalpur,_Natore,_Bangladesh_09.jpg",
    "alt_bn": "গ্রীন ভ্যালী পার্ক",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000279",
@@ -1385,8 +1143,8 @@
    "credit": "Sheronamhin17",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A6%A4%E0%A6%BF%E0%A6%B0_%E0%A6%AC%E0%A6%BF%E0%A6%B2_%E0%A6%A8%E0%A6%BE%E0%A6%9F%E0%A7%8B%E0%A6%B0.jpg",
    "alt_bn": "হালতির বিল",
-   "width": 1200,
-   "height": 716
+   "width": "1200",
+   "height": "716"
   },
   {
    "entry_id": "p000293",
@@ -1473,8 +1231,8 @@
    "credit": "Jusujon1980",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Hardinge_Bridge_05.jpg",
    "alt_bn": "হার্ডিঞ্জ ব্রীজ",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000297",
@@ -1715,8 +1473,8 @@
    "credit": "Shahriar Amin Fahim247",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Bangabandhu_Bridge_2.jpg",
    "alt_bn": "যমুনা সেতু",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "p000343",
@@ -1781,8 +1539,8 @@
    "credit": "Imdad Uddin",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%96%E0%A7%87%E0%A6%B0%E0%A7%81%E0%A6%AF%E0%A6%BC%E0%A6%BE_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6,_%E0%A6%B6%E0%A7%87%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0,_%E0%A6%AC%E0%A6%97%E0%A7%81%E0%A6%A1%E0%A6%BC%E0%A6%BE.jpg",
    "alt_bn": "খেরুয়া মসজিদ শেরপুর বগুড়া",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000416",
@@ -2067,8 +1825,8 @@
    "credit": "Rangan Datta Wiki",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Paharpur_Museum_1.jpg",
    "alt_bn": "পাহাড়পুর জাদুঘর",
-   "width": 1200,
-   "height": 795
+   "width": "1200",
+   "height": "795"
   },
   {
    "entry_id": "p000566",
@@ -2155,8 +1913,8 @@
    "credit": "Musfiq munna",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AA%E0%A7%8B%E0%A6%A1%E0%A6%BC%E0%A6%BE%E0%A6%A6%E0%A6%B9_%E0%A6%AE%E0%A7%87%E0%A6%B2%E0%A6%BE%E0%A6%B0_%E0%A6%97%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF_%E0%A6%96%E0%A7%87%E0%A6%B2%E0%A6%BE.jpg",
    "alt_bn": "পোড়াদহ মেলা",
-   "width": 927,
-   "height": 1200
+   "width": "927",
+   "height": "1200"
   },
   {
    "entry_id": "p000594",
@@ -2309,8 +2067,8 @@
    "credit": "Kazi Rashed Abdallah",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Shirajganj_Rabindra_Kachari_Bari.jpg",
    "alt_bn": "রবি ঠাকুরের কুঠিবাড়ী",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "p000600",
@@ -2441,8 +2199,8 @@
    "credit": "Kazi Faysal",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Main_entrance_of_Shaheed_A.H.M_Qamaruzzaman_Central_Park,_Rajshahi.jpg",
    "alt_bn": "রাজশাহী কেন্দ্রীয় উদ্যান ও চিড়িয়াখানা",
-   "width": 1200,
-   "height": 901
+   "width": "1200",
+   "height": "901"
   },
   {
    "entry_id": "p000614",
@@ -2707,28 +2465,6 @@
    "alt_bn": "টি বাঁধ",
    "width": "1200",
    "height": "900"
-  },
-  {
-   "entry_id": "p000749",
-   "wp_id": "1285",
-   "type": "places",
-   "slug": "three-dome-mosque",
-   "district": "Chapai Nawabganj",
-   "division": "Rajshahi",
-   "image_no": 1,
-   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
-   "path_large": "places/chapai-nawabganj/three-dome-mosque/01-1200.webp",
-   "path_thumb": "places/chapai-nawabganj/three-dome-mosque/01-600.webp",
-   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/chapai-nawabganj/three-dome-mosque/01-1200.webp",
-   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/chapai-nawabganj/three-dome-mosque/01-600.webp",
-   "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/20191021_165438sreemangal.jpg/1280px-20191021_165438sreemangal.jpg?utm_source=bn.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "source_domain": "thumb.wikimedia.org",
-   "license": "CC BY-SA 4.0",
-   "credit": "Sheikh shafiqur rahman",
-   "credit_url": "https://commons.wikimedia.org/wiki/File:20191021_165438sreemangal.jpg",
-   "alt_bn": "",
-   "width": "1200",
-   "height": "881"
   },
   {
    "entry_id": "p000750",
@@ -3237,116 +2973,6 @@
    "height": "900"
   },
   {
-   "entry_id": "p000865",
-   "wp_id": "1440",
-   "type": "places",
-   "slug": "thakur-anukulchandra-satsang-ashram-pabna",
-   "district": "Pabna",
-   "division": "Rajshahi",
-   "image_no": 1,
-   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
-   "path_large": "places/pabna/thakur-anukulchandra-satsang-ashram-pabna/01-1200.webp",
-   "path_thumb": "places/pabna/thakur-anukulchandra-satsang-ashram-pabna/01-600.webp",
-   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/pabna/thakur-anukulchandra-satsang-ashram-pabna/01-1200.webp",
-   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/pabna/thakur-anukulchandra-satsang-ashram-pabna/01-600.webp",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Sree_Sree_Thakur_Anukulchandra.jpg?utm_source=bn.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "source_domain": "upload.wikimedia.org",
-   "license": "CC BY-SA 4.0",
-   "credit": "MatirManush",
-   "credit_url": "https://commons.wikimedia.org/wiki/File:Sree_Sree_Thakur_Anukulchandra.jpg",
-   "alt_bn": "",
-   "width": "459",
-   "height": "600"
-  },
-  {
-   "entry_id": "p000865",
-   "wp_id": "1440",
-   "type": "places",
-   "slug": "thakur-anukulchandra-satsang-ashram-pabna",
-   "district": "Pabna",
-   "division": "Rajshahi",
-   "image_no": 2,
-   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
-   "path_large": "places/pabna/thakur-anukulchandra-satsang-ashram-pabna/02-1200.webp",
-   "path_thumb": "places/pabna/thakur-anukulchandra-satsang-ashram-pabna/02-600.webp",
-   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/pabna/thakur-anukulchandra-satsang-ashram-pabna/02-1200.webp",
-   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/pabna/thakur-anukulchandra-satsang-ashram-pabna/02-600.webp",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Logo_of_Satsang.jpg?utm_source=bn.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "source_domain": "upload.wikimedia.org",
-   "license": "CC BY-SA 4.0",
-   "credit": "User:Dinesh",
-   "credit_url": "https://commons.wikimedia.org/wiki/File:Logo_of_Satsang.jpg",
-   "alt_bn": "",
-   "width": "1200",
-   "height": "1200"
-  },
-  {
-   "entry_id": "p000865",
-   "wp_id": "1440",
-   "type": "places",
-   "slug": "thakur-anukulchandra-satsang-ashram-pabna",
-   "district": "Pabna",
-   "division": "Rajshahi",
-   "image_no": 3,
-   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
-   "path_large": "places/pabna/thakur-anukulchandra-satsang-ashram-pabna/03-1200.webp",
-   "path_thumb": "places/pabna/thakur-anukulchandra-satsang-ashram-pabna/03-600.webp",
-   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/pabna/thakur-anukulchandra-satsang-ashram-pabna/03-1200.webp",
-   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/pabna/thakur-anukulchandra-satsang-ashram-pabna/03-600.webp",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/PRAYER_IN_SATSANG_ASHRAM_%28DEOGHAR%2CJHARKHAND%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "source_domain": "upload.wikimedia.org",
-   "license": "CC BY-SA 4.0",
-   "credit": "MatirManush",
-   "credit_url": "https://commons.wikimedia.org/wiki/File:PRAYER_IN_SATSANG_ASHRAM_(DEOGHAR,JHARKHAND).jpg",
-   "alt_bn": "",
-   "width": "1200",
-   "height": "795"
-  },
-  {
-   "entry_id": "p000865",
-   "wp_id": "1440",
-   "type": "places",
-   "slug": "thakur-anukulchandra-satsang-ashram-pabna",
-   "district": "Pabna",
-   "division": "Rajshahi",
-   "image_no": 4,
-   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
-   "path_large": "places/pabna/thakur-anukulchandra-satsang-ashram-pabna/04-1200.webp",
-   "path_thumb": "places/pabna/thakur-anukulchandra-satsang-ashram-pabna/04-600.webp",
-   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/pabna/thakur-anukulchandra-satsang-ashram-pabna/04-1200.webp",
-   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/pabna/thakur-anukulchandra-satsang-ashram-pabna/04-600.webp",
-   "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Satsang_Ashram%2C_in_Deoghar_07.jpg/960px-Satsang_Ashram%2C_in_Deoghar_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "source_domain": "thumb.wikimedia.org",
-   "license": "CC BY 4.0",
-   "credit": "Pinakpani",
-   "credit_url": "https://commons.wikimedia.org/wiki/File:Satsang_Ashram,_in_Deoghar_07.jpg",
-   "alt_bn": "",
-   "width": "900",
-   "height": "1200"
-  },
-  {
-   "entry_id": "p000865",
-   "wp_id": "1440",
-   "type": "places",
-   "slug": "thakur-anukulchandra-satsang-ashram-pabna",
-   "district": "Pabna",
-   "division": "Rajshahi",
-   "image_no": 5,
-   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
-   "path_large": "places/pabna/thakur-anukulchandra-satsang-ashram-pabna/05-1200.webp",
-   "path_thumb": "places/pabna/thakur-anukulchandra-satsang-ashram-pabna/05-600.webp",
-   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/pabna/thakur-anukulchandra-satsang-ashram-pabna/05-1200.webp",
-   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/pabna/thakur-anukulchandra-satsang-ashram-pabna/05-600.webp",
-   "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Satsang_Ashram%2C_in_Deoghar_13.jpg/1280px-Satsang_Ashram%2C_in_Deoghar_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "source_domain": "thumb.wikimedia.org",
-   "license": "CC BY 4.0",
-   "credit": "Pinakpani",
-   "credit_url": "https://commons.wikimedia.org/wiki/File:Satsang_Ashram,_in_Deoghar_13.jpg",
-   "alt_bn": "",
-   "width": "1200",
-   "height": "900"
-  },
-  {
    "entry_id": "p000943",
    "wp_id": "4220",
    "type": "places",
@@ -3365,8 +2991,8 @@
    "credit": "Nahid.rajbd",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Shahid_Zia_Shishu_Park_23.jpg",
    "alt_bn": "",
-   "width": 1200,
-   "height": 675
+   "width": "1200",
+   "height": "675"
   },
   {
    "entry_id": "p000943",
@@ -3497,8 +3123,8 @@
    "credit": "ArifHossain.ED",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Gokul_Medh_Behula_Lakshindarer_Basar_Ghar.jpg",
    "alt_bn": "গোকুল মেধ",
-   "width": 1200,
-   "height": 516
+   "width": "1200",
+   "height": "516"
   },
   {
    "entry_id": "p000960",
@@ -3629,8 +3255,8 @@
    "credit": "Kazi Faysal",
    "credit_url": "https://commons.wikimedia.org/wiki/File:River_Padma_seen_from_top_of_the_Ferris_wheel_at_Shaheed_A.H.M_Qamaruzzaman_Central_Park,_Rajshahi.jpg",
    "alt_bn": "",
-   "width": 1200,
-   "height": 901
+   "width": "1200",
+   "height": "901"
   },
   {
    "entry_id": "p001125",
@@ -3937,8 +3563,8 @@
    "credit": "Masum-al-hasan",
    "credit_url": "https://commons.wikimedia.org/wiki/File:River_padma_from_padma_garden.jpeg",
    "alt_bn": "পদ্মা গার্ডেন",
-   "width": 1200,
-   "height": 675
+   "width": "1200",
+   "height": "675"
   },
   {
    "entry_id": "p001207",
@@ -3981,8 +3607,8 @@
    "credit": "Nahid.rajbd",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Lalon_Shah_Park_7.jpg",
    "alt_bn": "লালন শাহ পার্ক",
-   "width": 1200,
-   "height": 787
+   "width": "1200",
+   "height": "787"
   },
   {
    "entry_id": "p001229",
@@ -4443,8 +4069,8 @@
    "credit": "IdParvezMedia",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Liberation_War_Memorial.jpg",
    "alt_bn": "",
-   "width": 1200,
-   "height": 901
+   "width": "1200",
+   "height": "901"
   },
   {
    "entry_id": "p001664",
@@ -4465,8 +4091,8 @@
    "credit": "Wasiul Bahar",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Liberation_war_monument,_Bangladesh_Agricultural_University(BAU).jpg",
    "alt_bn": "",
-   "width": 1200,
-   "height": 904
+   "width": "1200",
+   "height": "904"
   },
   {
    "entry_id": "p001666",
