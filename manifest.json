@@ -265,12 +265,12 @@
  },
  {
   "entry_id": "h001783",
-  "wp_id": 1500,
+  "wp_id": "1500",
   "type": "hotels",
   "slug": "parjatan-motel-bogura-bogura",
   "district": "Bogura",
   "division": "Rajshahi",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "hotels/bogura/parjatan-motel-bogura-bogura/01-1200.webp",
   "path_thumb": "hotels/bogura/parjatan-motel-bogura-bogura/01-600.webp",
@@ -282,17 +282,17 @@
   "credit": "Mahmudul Karim Farsad",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Prjatan_Motel-_Bogra_%28Bonani%2C_Bogra%29_1.JPG",
   "alt_bn": "পর্যটন মোটেল বগুড়া",
-  "width": 640,
-  "height": 480
+  "width": "640",
+  "height": "480"
  },
  {
   "entry_id": "h001783",
-  "wp_id": 1500,
+  "wp_id": "1500",
   "type": "hotels",
   "slug": "parjatan-motel-bogura-bogura",
   "district": "Bogura",
   "division": "Rajshahi",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "hotels/bogura/parjatan-motel-bogura-bogura/02-1200.webp",
   "path_thumb": "hotels/bogura/parjatan-motel-bogura-bogura/02-600.webp",
@@ -304,17 +304,17 @@
   "credit": "Mahmudul Karim Farsad",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Prjatan_Motel-_Bogra_%28Bonani%2C_Bogra%29_4.JPG",
   "alt_bn": "পর্যটন মোটেল বগুড়া",
-  "width": 640,
-  "height": 480
+  "width": "640",
+  "height": "480"
  },
  {
   "entry_id": "h001783",
-  "wp_id": 1500,
+  "wp_id": "1500",
   "type": "hotels",
   "slug": "parjatan-motel-bogura-bogura",
   "district": "Bogura",
   "division": "Rajshahi",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "hotels/bogura/parjatan-motel-bogura-bogura/03-1200.webp",
   "path_thumb": "hotels/bogura/parjatan-motel-bogura-bogura/03-600.webp",
@@ -326,17 +326,17 @@
   "credit": "Mahmudul Karim Farsad",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Prjatan_Motel-_Bogra_%28Bonani%2C_Bogra%29_7.JPG",
   "alt_bn": "পর্যটন মোটেল বগুড়া",
-  "width": 640,
-  "height": 480
+  "width": "640",
+  "height": "480"
  },
  {
   "entry_id": "h001783",
-  "wp_id": 1500,
+  "wp_id": "1500",
   "type": "hotels",
   "slug": "parjatan-motel-bogura-bogura",
   "district": "Bogura",
   "division": "Rajshahi",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "hotels/bogura/parjatan-motel-bogura-bogura/04-1200.webp",
   "path_thumb": "hotels/bogura/parjatan-motel-bogura-bogura/04-600.webp",
@@ -348,17 +348,17 @@
   "credit": "Mahmudul Karim Farsad",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Prjatan_Motel-_Bogra_%28Bonani%2C_Bogra%29_6.JPG",
   "alt_bn": "পর্যটন মোটেল বগুড়া",
-  "width": 640,
-  "height": 480
+  "width": "640",
+  "height": "480"
  },
  {
   "entry_id": "h001783",
-  "wp_id": 1500,
+  "wp_id": "1500",
   "type": "hotels",
   "slug": "parjatan-motel-bogura-bogura",
   "district": "Bogura",
   "division": "Rajshahi",
-  "image_no": 5,
+  "image_no": "5",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "hotels/bogura/parjatan-motel-bogura-bogura/05-1200.webp",
   "path_thumb": "hotels/bogura/parjatan-motel-bogura-bogura/05-600.webp",
@@ -370,17 +370,17 @@
   "credit": "Mahmudul Karim Farsad",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Prjatan_Motel-_Bogra_%28Bonani%2C_Bogra%29_3.JPG",
   "alt_bn": "পর্যটন মোটেল বগুড়া",
-  "width": 640,
-  "height": 480
+  "width": "640",
+  "height": "480"
  },
  {
   "entry_id": "h001783",
-  "wp_id": 1500,
+  "wp_id": "1500",
   "type": "hotels",
   "slug": "parjatan-motel-bogura-bogura",
   "district": "Bogura",
   "division": "Rajshahi",
-  "image_no": 6,
+  "image_no": "6",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "hotels/bogura/parjatan-motel-bogura-bogura/06-1200.webp",
   "path_thumb": "hotels/bogura/parjatan-motel-bogura-bogura/06-600.webp",
@@ -392,8 +392,8 @@
   "credit": "Mahmudul Karim Farsad",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Prjatan_Motel-_Bogra_%28Bonani%2C_Bogra%29_2.JPG",
   "alt_bn": "পর্যটন মোটেল বগুড়া",
-  "width": 640,
-  "height": 480
+  "width": "640",
+  "height": "480"
  },
  {
   "entry_id": "h002151",
@@ -2817,12 +2817,12 @@
  },
  {
   "entry_id": "p000860",
-  "wp_id": 1429,
+  "wp_id": "1429",
   "type": "places",
   "slug": "vasu-vihara-bogura",
   "district": "Bogura",
   "division": "Rajshahi",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/bogura/vasu-vihara-bogura/01-1200.webp",
   "path_thumb": "places/bogura/vasu-vihara-bogura/01-600.webp",
@@ -2834,17 +2834,17 @@
   "credit": "Redmin",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Bhasu_Vihara%2C_Bogura%2C_Bangladesh_18.jpg",
   "alt_bn": "ভাসু বিহার বগুড়া",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p000860",
-  "wp_id": 1429,
+  "wp_id": "1429",
   "type": "places",
   "slug": "vasu-vihara-bogura",
   "district": "Bogura",
   "division": "Rajshahi",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/bogura/vasu-vihara-bogura/02-1200.webp",
   "path_thumb": "places/bogura/vasu-vihara-bogura/02-600.webp",
@@ -2856,17 +2856,17 @@
   "credit": "Radman Siddiki",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Bhasu_Vihara%2C_Bogura%2C_Bangladesh_22.jpg",
   "alt_bn": "ভাসু বিহার বগুড়া",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p000860",
-  "wp_id": 1429,
+  "wp_id": "1429",
   "type": "places",
   "slug": "vasu-vihara-bogura",
   "district": "Bogura",
   "division": "Rajshahi",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/bogura/vasu-vihara-bogura/03-1200.webp",
   "path_thumb": "places/bogura/vasu-vihara-bogura/03-600.webp",
@@ -2878,17 +2878,17 @@
   "credit": "Redmin",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Bhasu_Vihara%2C_Bogura%2C_Bangladesh_07.jpg",
   "alt_bn": "ভাসু বিহার বগুড়া",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p000860",
-  "wp_id": 1429,
+  "wp_id": "1429",
   "type": "places",
   "slug": "vasu-vihara-bogura",
   "district": "Bogura",
   "division": "Rajshahi",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/bogura/vasu-vihara-bogura/04-1200.webp",
   "path_thumb": "places/bogura/vasu-vihara-bogura/04-600.webp",
@@ -2900,17 +2900,17 @@
   "credit": "Redmin",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Bhasu_Vihara%2C_Bogura%2C_Bangladesh_04.jpg",
   "alt_bn": "ভাসু বিহার বগুড়া",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p000860",
-  "wp_id": 1429,
+  "wp_id": "1429",
   "type": "places",
   "slug": "vasu-vihara-bogura",
   "district": "Bogura",
   "division": "Rajshahi",
-  "image_no": 5,
+  "image_no": "5",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/bogura/vasu-vihara-bogura/05-1200.webp",
   "path_thumb": "places/bogura/vasu-vihara-bogura/05-600.webp",
@@ -2922,17 +2922,17 @@
   "credit": "Radman Siddiki",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Bhasu_Vihara%2C_Bogura%2C_Bangladesh_08.jpg",
   "alt_bn": "ভাসু বিহার বগুড়া",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p000860",
-  "wp_id": 1429,
+  "wp_id": "1429",
   "type": "places",
   "slug": "vasu-vihara-bogura",
   "district": "Bogura",
   "division": "Rajshahi",
-  "image_no": 6,
+  "image_no": "6",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/bogura/vasu-vihara-bogura/06-1200.webp",
   "path_thumb": "places/bogura/vasu-vihara-bogura/06-600.webp",
@@ -2944,8 +2944,8 @@
   "credit": "Redmin",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Bhasu_Vihara%2C_Bogura%2C_Bangladesh_03.jpg",
   "alt_bn": "ভাসু বিহার বগুড়া",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002154",
@@ -3650,6 +3650,28 @@
   "alt_bn": "Khania Dighi Mosque",
   "width": "1200",
   "height": "900"
+ },
+ {
+  "entry_id": "p002370",
+  "wp_id": "",
+  "type": "places",
+  "slug": "kotwali-gate-chapai-nawabganj",
+  "district": "Chapai Nawabganj",
+  "division": "Rajshahi",
+  "image_no": 1,
+  "repo": "Royal-Travel-Guide-Photos-Rajshahi",
+  "path_large": "places/chapai-nawabganj/kotwali-gate-chapai-nawabganj/01-1200.webp",
+  "path_thumb": "places/chapai-nawabganj/kotwali-gate-chapai-nawabganj/01-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/chapai-nawabganj/kotwali-gate-chapai-nawabganj/01-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/chapai-nawabganj/kotwali-gate-chapai-nawabganj/01-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Gaur_Kotwali_Gate_by_Ravenshaw_1860.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "Public domain",
+  "credit": "Thomas Edward Ravenshaw",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Gaur_Kotwali_Gate_by_Ravenshaw_1860.jpg",
+  "alt_bn": "কোতয়ালী দরওয়াজা",
+  "width": 1200,
+  "height": 954
  },
  {
   "entry_id": "p000502",
@@ -5946,7 +5968,7 @@
   "slug": "naogaon-district-stadium-naogaon",
   "district": "Naogaon",
   "division": "Rajshahi",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/naogaon/naogaon-district-stadium-naogaon/01-1200.webp",
   "path_thumb": "places/naogaon/naogaon-district-stadium-naogaon/01-600.webp",
@@ -5958,8 +5980,8 @@
   "credit": "Faysal Bin Darul",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Naogaon_District_Stadium_%28Bangladesh%29.png",
   "alt_bn": "নওগাঁ জেলা স্টেডিয়াম",
-  "width": 870,
-  "height": 580
+  "width": "870",
+  "height": "580"
  },
  {
   "entry_id": "p001208",
@@ -6738,7 +6760,7 @@
   "slug": "natore-district-stadium-natore",
   "district": "Natore",
   "division": "Rajshahi",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/natore/natore-district-stadium-natore/01-1200.webp",
   "path_thumb": "places/natore/natore-district-stadium-natore/01-600.webp",
@@ -6750,8 +6772,8 @@
   "credit": "Habib Rabbi",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Natore_Stadium.jpg",
   "alt_bn": "শংকর গোবিন্দ চৌধুরী স্টেডিয়াম",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p001948",
@@ -11182,7 +11204,7 @@
   "slug": "rajshahi-district-stadium-rajshahi",
   "district": "Rajshahi",
   "division": "Rajshahi",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/rajshahi/rajshahi-district-stadium-rajshahi/01-1200.webp",
   "path_thumb": "places/rajshahi/rajshahi-district-stadium-rajshahi/01-600.webp",
@@ -11194,8 +11216,8 @@
   "credit": "Sojol Rana",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Rajshahi_District_Stadium.jpg",
   "alt_bn": "রাজশাহী জেলা স্টেডিয়াম",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002332",
@@ -11204,7 +11226,7 @@
   "slug": "rajshahi-district-stadium-rajshahi",
   "district": "Rajshahi",
   "division": "Rajshahi",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/rajshahi/rajshahi-district-stadium-rajshahi/02-1200.webp",
   "path_thumb": "places/rajshahi/rajshahi-district-stadium-rajshahi/02-600.webp",
@@ -11216,8 +11238,8 @@
   "credit": "FaysaLBinDaruL",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Freedom_Fighter%28Muktijoddha%29_Memorial_Stadium_outfield.jpg",
   "alt_bn": "রাজশাহী জেলা স্টেডিয়াম",
-  "width": 1200,
-  "height": 324
+  "width": "1200",
+  "height": "324"
  },
  {
   "entry_id": "p002332",
@@ -11226,7 +11248,7 @@
   "slug": "rajshahi-district-stadium-rajshahi",
   "district": "Rajshahi",
   "division": "Rajshahi",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/rajshahi/rajshahi-district-stadium-rajshahi/03-1200.webp",
   "path_thumb": "places/rajshahi/rajshahi-district-stadium-rajshahi/03-600.webp",
@@ -11238,8 +11260,8 @@
   "credit": "Sojol Rana",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Rajshahi_District_Stadium_0001.jpg",
   "alt_bn": "রাজশাহী জেলা স্টেডিয়াম",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002332",
@@ -11248,7 +11270,7 @@
   "slug": "rajshahi-district-stadium-rajshahi",
   "district": "Rajshahi",
   "division": "Rajshahi",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/rajshahi/rajshahi-district-stadium-rajshahi/04-1200.webp",
   "path_thumb": "places/rajshahi/rajshahi-district-stadium-rajshahi/04-600.webp",
@@ -11260,8 +11282,8 @@
   "credit": "Sojol Rana",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Rajshahi_District_Stadium_0002.jpg",
   "alt_bn": "রাজশাহী জেলা স্টেডিয়াম",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002332",
@@ -11270,7 +11292,7 @@
   "slug": "rajshahi-district-stadium-rajshahi",
   "district": "Rajshahi",
   "division": "Rajshahi",
-  "image_no": 5,
+  "image_no": "5",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/rajshahi/rajshahi-district-stadium-rajshahi/05-1200.webp",
   "path_thumb": "places/rajshahi/rajshahi-district-stadium-rajshahi/05-600.webp",
@@ -11282,8 +11304,8 @@
   "credit": "Sojol Rana",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Rajshahi_District_Stadium_0003.jpg",
   "alt_bn": "রাজশাহী জেলা স্টেডিয়াম",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002332",
@@ -11292,7 +11314,7 @@
   "slug": "rajshahi-district-stadium-rajshahi",
   "district": "Rajshahi",
   "division": "Rajshahi",
-  "image_no": 6,
+  "image_no": "6",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/rajshahi/rajshahi-district-stadium-rajshahi/06-1200.webp",
   "path_thumb": "places/rajshahi/rajshahi-district-stadium-rajshahi/06-600.webp",
@@ -11304,8 +11326,8 @@
   "credit": "Sojol Rana",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Rajshahi_District_Stadium_0004.jpg",
   "alt_bn": "রাজশাহী জেলা স্টেডিয়াম",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002178",
@@ -11358,7 +11380,7 @@
   "slug": "rajshahi-university-stadium-rajshahi",
   "district": "Rajshahi",
   "division": "Rajshahi",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/rajshahi/rajshahi-university-stadium-rajshahi/01-1200.webp",
   "path_thumb": "places/rajshahi/rajshahi-university-stadium-rajshahi/01-600.webp",
@@ -11370,8 +11392,8 @@
   "credit": "Masum-al-hasan",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Rajshahi_university_stadium_1.JPG",
   "alt_bn": "রাজশাহী বিশ্ববিদ্যালয় স্টেডিয়াম",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002333",
@@ -11380,7 +11402,7 @@
   "slug": "rajshahi-university-stadium-rajshahi",
   "district": "Rajshahi",
   "division": "Rajshahi",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/rajshahi/rajshahi-university-stadium-rajshahi/02-1200.webp",
   "path_thumb": "places/rajshahi/rajshahi-university-stadium-rajshahi/02-600.webp",
@@ -11392,8 +11414,8 @@
   "credit": "RockyMasum",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Front_side_of_stadium%2C_Rajshai_University.jpg",
   "alt_bn": "রাজশাহী বিশ্ববিদ্যালয় স্টেডিয়াম",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002333",
@@ -11402,7 +11424,7 @@
   "slug": "rajshahi-university-stadium-rajshahi",
   "district": "Rajshahi",
   "division": "Rajshahi",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/rajshahi/rajshahi-university-stadium-rajshahi/03-1200.webp",
   "path_thumb": "places/rajshahi/rajshahi-university-stadium-rajshahi/03-600.webp",
@@ -11414,8 +11436,8 @@
   "credit": "Tanvir Rahat",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Habibur_Rahmam_Stadium%2C_Rajshahi_University_2.jpg",
   "alt_bn": "রাজশাহী বিশ্ববিদ্যালয় স্টেডিয়াম",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002333",
@@ -11424,7 +11446,7 @@
   "slug": "rajshahi-university-stadium-rajshahi",
   "district": "Rajshahi",
   "division": "Rajshahi",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/rajshahi/rajshahi-university-stadium-rajshahi/04-1200.webp",
   "path_thumb": "places/rajshahi/rajshahi-university-stadium-rajshahi/04-600.webp",
@@ -11436,8 +11458,8 @@
   "credit": "Tanvir Rahat",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Habibur_Rahmam_Stadium%2C_Rajshahi_University.jpg",
   "alt_bn": "রাজশাহী বিশ্ববিদ্যালয় স্টেডিয়াম",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002333",
@@ -11446,7 +11468,7 @@
   "slug": "rajshahi-university-stadium-rajshahi",
   "district": "Rajshahi",
   "division": "Rajshahi",
-  "image_no": 5,
+  "image_no": "5",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/rajshahi/rajshahi-university-stadium-rajshahi/05-1200.webp",
   "path_thumb": "places/rajshahi/rajshahi-university-stadium-rajshahi/05-600.webp",
@@ -11458,8 +11480,8 @@
   "credit": "FaysaLBinDaruL",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Rajshahi_Stadium_August_2019.jpg",
   "alt_bn": "রাজশাহী বিশ্ববিদ্যালয় স্টেডিয়াম",
-  "width": 1200,
-  "height": 316
+  "width": "1200",
+  "height": "316"
  },
  {
   "entry_id": "p002333",
@@ -11468,7 +11490,7 @@
   "slug": "rajshahi-university-stadium-rajshahi",
   "district": "Rajshahi",
   "division": "Rajshahi",
-  "image_no": 6,
+  "image_no": "6",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/rajshahi/rajshahi-university-stadium-rajshahi/06-1200.webp",
   "path_thumb": "places/rajshahi/rajshahi-university-stadium-rajshahi/06-600.webp",
@@ -11480,8 +11502,8 @@
   "credit": "Tanvir Rahat",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Rajshahi_University_Stadium_%2C_Bangladesh_2.jpg",
   "alt_bn": "রাজশাহী বিশ্ববিদ্যালয় স্টেডিয়াম",
-  "width": 1200,
-  "height": 902
+  "width": "1200",
+  "height": "902"
  },
  {
   "entry_id": "p001649",
