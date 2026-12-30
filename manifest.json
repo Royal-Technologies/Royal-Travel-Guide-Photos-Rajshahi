@@ -3526,7 +3526,7 @@
   "slug": "kansat-zamindar-bari-chapai-nawabganj",
   "district": "Chapai Nawabganj",
   "division": "Rajshahi",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/01-1200.webp",
   "path_thumb": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/01-600.webp",
@@ -3538,8 +3538,8 @@
   "credit": "Porag61",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Kansat_Palace_PRG_8320.jpg",
   "alt_bn": "",
-  "width": 1200,
-  "height": 801
+  "width": "1200",
+  "height": "801"
  },
  {
   "entry_id": "p002034",
@@ -3548,7 +3548,7 @@
   "slug": "kansat-zamindar-bari-chapai-nawabganj",
   "district": "Chapai Nawabganj",
   "division": "Rajshahi",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/02-1200.webp",
   "path_thumb": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/02-600.webp",
@@ -3560,8 +3560,8 @@
   "credit": "Nahid.rajbd",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Kansat_Palace_01.jpg",
   "alt_bn": "",
-  "width": 1200,
-  "height": 694
+  "width": "1200",
+  "height": "694"
  },
  {
   "entry_id": "p002034",
@@ -3570,7 +3570,7 @@
   "slug": "kansat-zamindar-bari-chapai-nawabganj",
   "district": "Chapai Nawabganj",
   "division": "Rajshahi",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/03-1200.webp",
   "path_thumb": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/03-600.webp",
@@ -3582,8 +3582,8 @@
   "credit": "Nahid.rajbd",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Kansat_Palace_02.jpg",
   "alt_bn": "",
-  "width": 1200,
-  "height": 744
+  "width": "1200",
+  "height": "744"
  },
  {
   "entry_id": "p002034",
@@ -3592,7 +3592,7 @@
   "slug": "kansat-zamindar-bari-chapai-nawabganj",
   "district": "Chapai Nawabganj",
   "division": "Rajshahi",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/04-1200.webp",
   "path_thumb": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/04-600.webp",
@@ -3604,8 +3604,8 @@
   "credit": "NahidHossain",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Kansat_Palace_03.jpg",
   "alt_bn": "",
-  "width": 1200,
-  "height": 1011
+  "width": "1200",
+  "height": "1011"
  },
  {
   "entry_id": "p002034",
@@ -3614,7 +3614,7 @@
   "slug": "kansat-zamindar-bari-chapai-nawabganj",
   "district": "Chapai Nawabganj",
   "division": "Rajshahi",
-  "image_no": 5,
+  "image_no": "5",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/05-1200.webp",
   "path_thumb": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/05-600.webp",
@@ -3626,8 +3626,8 @@
   "credit": "Nahid.rajbd",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Kansat_Palace_04.jpg",
   "alt_bn": "",
-  "width": 1200,
-  "height": 631
+  "width": "1200",
+  "height": "631"
  },
  {
   "entry_id": "p002034",
@@ -3636,7 +3636,7 @@
   "slug": "kansat-zamindar-bari-chapai-nawabganj",
   "district": "Chapai Nawabganj",
   "division": "Rajshahi",
-  "image_no": 6,
+  "image_no": "6",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/06-1200.webp",
   "path_thumb": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/06-600.webp",
@@ -3648,8 +3648,8 @@
   "credit": "Nahid.rajbd",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Kansat_Palace_05.jpg",
   "alt_bn": "",
-  "width": 1200,
-  "height": 710
+  "width": "1200",
+  "height": "710"
  },
  {
   "entry_id": "p001772",
@@ -3785,12 +3785,12 @@
  },
  {
   "entry_id": "p000395",
-  "wp_id": 899,
+  "wp_id": "899",
   "type": "places",
   "slug": "khoniadighi-mosque-chapainawabganj",
   "district": "Chapai Nawabganj",
   "division": "Rajshahi",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/01-1200.webp",
   "path_thumb": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/01-600.webp",
@@ -3802,17 +3802,17 @@
   "credit": "Tawkir.ahmad",
   "credit_url": "https://commons.wikimedia.org/wiki/File:A_corner_view_of_Khania_Dighi_Mosque.jpg",
   "alt_bn": "খনিয়াদিঘি মসজিদ",
-  "width": 900,
-  "height": 1200
+  "width": "900",
+  "height": "1200"
  },
  {
   "entry_id": "p000395",
-  "wp_id": 899,
+  "wp_id": "899",
   "type": "places",
   "slug": "khoniadighi-mosque-chapainawabganj",
   "district": "Chapai Nawabganj",
   "division": "Rajshahi",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/02-1200.webp",
   "path_thumb": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/02-600.webp",
@@ -3824,17 +3824,17 @@
   "credit": "Tosikul bd",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Chamachika_Mosjid_%281%29.jpg",
   "alt_bn": "খনিয়াদিঘি মসজিদ",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p000395",
-  "wp_id": 899,
+  "wp_id": "899",
   "type": "places",
   "slug": "khoniadighi-mosque-chapainawabganj",
   "district": "Chapai Nawabganj",
   "division": "Rajshahi",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/03-1200.webp",
   "path_thumb": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/03-600.webp",
@@ -3846,17 +3846,17 @@
   "credit": "Kazi Rashed Abdallah",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Chapai_KhaniaDighiMosque_03Jun16_MG_4933.jpg",
   "alt_bn": "খনিয়াদিঘি মসজিদ",
-  "width": 1200,
-  "height": 801
+  "width": "1200",
+  "height": "801"
  },
  {
   "entry_id": "p000395",
-  "wp_id": 899,
+  "wp_id": "899",
   "type": "places",
   "slug": "khoniadighi-mosque-chapainawabganj",
   "district": "Chapai Nawabganj",
   "division": "Rajshahi",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/04-1200.webp",
   "path_thumb": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/04-600.webp",
@@ -3868,17 +3868,17 @@
   "credit": "Kazi Rashed Abdallah",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Chapai_KhaniaDighiMosque_03Jun16_MG_4934.jpg",
   "alt_bn": "খনিয়াদিঘি মসজিদ",
-  "width": 1200,
-  "height": 800
+  "width": "1200",
+  "height": "800"
  },
  {
   "entry_id": "p000395",
-  "wp_id": 899,
+  "wp_id": "899",
   "type": "places",
   "slug": "khoniadighi-mosque-chapainawabganj",
   "district": "Chapai Nawabganj",
   "division": "Rajshahi",
-  "image_no": 5,
+  "image_no": "5",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/05-1200.webp",
   "path_thumb": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/05-600.webp",
@@ -3890,17 +3890,17 @@
   "credit": "Kazi Rashed Abdallah",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Chapai_KhaniaDighiMosque_03Jun16_MG_4937.jpg",
   "alt_bn": "খনিয়াদিঘি মসজিদ",
-  "width": 800,
-  "height": 1200
+  "width": "800",
+  "height": "1200"
  },
  {
   "entry_id": "p000395",
-  "wp_id": 899,
+  "wp_id": "899",
   "type": "places",
   "slug": "khoniadighi-mosque-chapainawabganj",
   "district": "Chapai Nawabganj",
   "division": "Rajshahi",
-  "image_no": 6,
+  "image_no": "6",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/06-1200.webp",
   "path_thumb": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/06-600.webp",
@@ -3912,8 +3912,8 @@
   "credit": "Kazi Rashed Abdallah",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Chapai_KhaniaDighiMosque_03Jun16_MG_4940.jpg",
   "alt_bn": "খনিয়াদিঘি মসজিদ",
-  "width": 1200,
-  "height": 800
+  "width": "1200",
+  "height": "800"
  },
  {
   "entry_id": "p002370",
@@ -7178,7 +7178,7 @@
   "slug": "rin-sri-sri-jayakali-mother-temple-natore",
   "district": "Natore",
   "division": "Rajshahi",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/01-1200.webp",
   "path_thumb": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/01-600.webp",
@@ -7190,8 +7190,8 @@
   "credit": "BadhonCR",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A6%AF%E0%A6%BC%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%80_%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B0_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0_%E0%A7%A7%E0%A7%A7.jpg",
   "alt_bn": "রীঁ শ্রী শ্রী জয়কালী মাতার মন্দির",
-  "width": 1200,
-  "height": 675
+  "width": "1200",
+  "height": "675"
  },
  {
   "entry_id": "p002128",
@@ -7200,7 +7200,7 @@
   "slug": "rin-sri-sri-jayakali-mother-temple-natore",
   "district": "Natore",
   "division": "Rajshahi",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/02-1200.webp",
   "path_thumb": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/02-600.webp",
@@ -7212,8 +7212,8 @@
   "credit": "BadhonCR",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A6%AF%E0%A6%BC%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%80_%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B0_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0_%E0%A7%A6%E0%A7%A7.jpg",
   "alt_bn": "রীঁ শ্রী শ্রী জয়কালী মাতার মন্দির",
-  "width": 1200,
-  "height": 675
+  "width": "1200",
+  "height": "675"
  },
  {
   "entry_id": "p002128",
@@ -7222,7 +7222,7 @@
   "slug": "rin-sri-sri-jayakali-mother-temple-natore",
   "district": "Natore",
   "division": "Rajshahi",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/03-1200.webp",
   "path_thumb": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/03-600.webp",
@@ -7234,8 +7234,8 @@
   "credit": "BadhonCR",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A6%AF%E0%A6%BC%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%80_%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B0_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0_%E0%A7%A6%E0%A7%A8.jpg",
   "alt_bn": "রীঁ শ্রী শ্রী জয়কালী মাতার মন্দির",
-  "width": 675,
-  "height": 1200
+  "width": "675",
+  "height": "1200"
  },
  {
   "entry_id": "p002128",
@@ -7244,7 +7244,7 @@
   "slug": "rin-sri-sri-jayakali-mother-temple-natore",
   "district": "Natore",
   "division": "Rajshahi",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/04-1200.webp",
   "path_thumb": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/04-600.webp",
@@ -7256,8 +7256,8 @@
   "credit": "BadhonCR",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A6%AF%E0%A6%BC%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%80_%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B0_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0_%E0%A7%A6%E0%A7%A9.jpg",
   "alt_bn": "রীঁ শ্রী শ্রী জয়কালী মাতার মন্দির",
-  "width": 1152,
-  "height": 864
+  "width": "1152",
+  "height": "864"
  },
  {
   "entry_id": "p002128",
@@ -7266,7 +7266,7 @@
   "slug": "rin-sri-sri-jayakali-mother-temple-natore",
   "district": "Natore",
   "division": "Rajshahi",
-  "image_no": 5,
+  "image_no": "5",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/05-1200.webp",
   "path_thumb": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/05-600.webp",
@@ -7278,8 +7278,8 @@
   "credit": "BadhonCR",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A6%AF%E0%A6%BC%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%80_%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B0_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0_%E0%A7%A6%E0%A7%AA.jpg",
   "alt_bn": "রীঁ শ্রী শ্রী জয়কালী মাতার মন্দির",
-  "width": 1152,
-  "height": 864
+  "width": "1152",
+  "height": "864"
  },
  {
   "entry_id": "p002128",
@@ -7288,7 +7288,7 @@
   "slug": "rin-sri-sri-jayakali-mother-temple-natore",
   "district": "Natore",
   "division": "Rajshahi",
-  "image_no": 6,
+  "image_no": "6",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/06-1200.webp",
   "path_thumb": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/06-600.webp",
@@ -7300,8 +7300,8 @@
   "credit": "BadhonCR",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A6%AF%E0%A6%BC%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%80_%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B0_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0_%E0%A7%A6%E0%A7%AB.jpg",
   "alt_bn": "রীঁ শ্রী শ্রী জয়কালী মাতার মন্দির",
-  "width": 430,
-  "height": 640
+  "width": "430",
+  "height": "640"
  },
  {
   "entry_id": "p002064",
@@ -7310,7 +7310,7 @@
   "slug": "uttara-ganabhaban-museum-natore",
   "district": "Natore",
   "division": "Rajshahi",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/natore/uttara-ganabhaban-museum-natore/01-1200.webp",
   "path_thumb": "places/natore/uttara-ganabhaban-museum-natore/01-600.webp",
@@ -7322,8 +7322,8 @@
   "credit": "ShahadatHossain",
   "credit_url": "https://commons.wikimedia.org/wiki/File:A_Monkey%2C_Mini_Zoo%2C_Uttara_Ganabhaban.jpg",
   "alt_bn": "",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002064",
@@ -7332,7 +7332,7 @@
   "slug": "uttara-ganabhaban-museum-natore",
   "district": "Natore",
   "division": "Rajshahi",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/natore/uttara-ganabhaban-museum-natore/02-1200.webp",
   "path_thumb": "places/natore/uttara-ganabhaban-museum-natore/02-600.webp",
@@ -7344,8 +7344,8 @@
   "credit": "Mzz Tanmay",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Artillery_%28_weapons_%29_of_Uttara_Gonobhaban.jpg",
   "alt_bn": "",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002064",
@@ -7354,7 +7354,7 @@
   "slug": "uttara-ganabhaban-museum-natore",
   "district": "Natore",
   "division": "Rajshahi",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/natore/uttara-ganabhaban-museum-natore/03-1200.webp",
   "path_thumb": "places/natore/uttara-ganabhaban-museum-natore/03-600.webp",
@@ -7366,8 +7366,8 @@
   "credit": "Shariful iea",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Beside_the_Building_of_Uttara_Gonobhaban_03.jpg",
   "alt_bn": "",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002064",
@@ -7376,7 +7376,7 @@
   "slug": "uttara-ganabhaban-museum-natore",
   "district": "Natore",
   "division": "Rajshahi",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/natore/uttara-ganabhaban-museum-natore/04-1200.webp",
   "path_thumb": "places/natore/uttara-ganabhaban-museum-natore/04-600.webp",
@@ -7388,8 +7388,8 @@
   "credit": "Shariful iea",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Building_of_Uttara_Gonobhaban_02.jpg",
   "alt_bn": "",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p000773",
@@ -7596,7 +7596,7 @@
   "slug": "apratirodhyo-chatmohar-pabna",
   "district": "Pabna",
   "division": "Rajshahi",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/pabna/apratirodhyo-chatmohar-pabna/01-1200.webp",
   "path_thumb": "places/pabna/apratirodhyo-chatmohar-pabna/01-600.webp",
@@ -7608,8 +7608,8 @@
   "credit": "Niriho khoka",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Opotirodh_chatmohar.jpg",
   "alt_bn": "‘অপ্রতিরোধ্য চাটমোহর",
-  "width": 1200,
-  "height": 722
+  "width": "1200",
+  "height": "722"
  },
  {
   "entry_id": "p001954",
@@ -12255,12 +12255,12 @@
  },
  {
   "entry_id": "p000634",
-  "wp_id": 1158,
+  "wp_id": "1158",
   "type": "places",
   "slug": "ru-martyrs-memorial-museum",
   "district": "Rajshahi",
   "division": "Rajshahi",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/rajshahi/ru-martyrs-memorial-museum/01-1200.webp",
   "path_thumb": "places/rajshahi/ru-martyrs-memorial-museum/01-600.webp",
@@ -12272,17 +12272,17 @@
   "credit": "Imran Ahmed",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Smrity_71_-_RU_-_3.JPG",
   "alt_bn": "শহীদ স্মৃতি সংগ্রহশালা",
-  "width": 1200,
-  "height": 800
+  "width": "1200",
+  "height": "800"
  },
  {
   "entry_id": "p000634",
-  "wp_id": 1158,
+  "wp_id": "1158",
   "type": "places",
   "slug": "ru-martyrs-memorial-museum",
   "district": "Rajshahi",
   "division": "Rajshahi",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/rajshahi/ru-martyrs-memorial-museum/02-1200.webp",
   "path_thumb": "places/rajshahi/ru-martyrs-memorial-museum/02-600.webp",
@@ -12294,17 +12294,17 @@
   "credit": "Mmrsafy",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Sahid_Smriti_Songrohosala_of_University_of_Rajshahi_01.jpg",
   "alt_bn": "শহীদ স্মৃতি সংগ্রহশালা",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p000634",
-  "wp_id": 1158,
+  "wp_id": "1158",
   "type": "places",
   "slug": "ru-martyrs-memorial-museum",
   "district": "Rajshahi",
   "division": "Rajshahi",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/rajshahi/ru-martyrs-memorial-museum/03-1200.webp",
   "path_thumb": "places/rajshahi/ru-martyrs-memorial-museum/03-600.webp",
@@ -12316,17 +12316,17 @@
   "credit": "Mmrsafy",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Sahid_Smriti_Songrohosala_of_University_of_Rajshahi_02.jpg",
   "alt_bn": "শহীদ স্মৃতি সংগ্রহশালা",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p000634",
-  "wp_id": 1158,
+  "wp_id": "1158",
   "type": "places",
   "slug": "ru-martyrs-memorial-museum",
   "district": "Rajshahi",
   "division": "Rajshahi",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/rajshahi/ru-martyrs-memorial-museum/04-1200.webp",
   "path_thumb": "places/rajshahi/ru-martyrs-memorial-museum/04-600.webp",
@@ -12338,17 +12338,17 @@
   "credit": "Mmrsafy",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Sahid_Smriti_Songrohosala_of_University_of_Rajshahi_03.jpg",
   "alt_bn": "শহীদ স্মৃতি সংগ্রহশালা",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p000634",
-  "wp_id": 1158,
+  "wp_id": "1158",
   "type": "places",
   "slug": "ru-martyrs-memorial-museum",
   "district": "Rajshahi",
   "division": "Rajshahi",
-  "image_no": 5,
+  "image_no": "5",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/rajshahi/ru-martyrs-memorial-museum/05-1200.webp",
   "path_thumb": "places/rajshahi/ru-martyrs-memorial-museum/05-600.webp",
@@ -12360,17 +12360,17 @@
   "credit": "Masum-al-hasan",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Shaeed_smriti_songrohosala%2C_rajshahi_university.jpg",
   "alt_bn": "শহীদ স্মৃতি সংগ্রহশালা",
-  "width": 1200,
-  "height": 788
+  "width": "1200",
+  "height": "788"
  },
  {
   "entry_id": "p000634",
-  "wp_id": 1158,
+  "wp_id": "1158",
   "type": "places",
   "slug": "ru-martyrs-memorial-museum",
   "district": "Rajshahi",
   "division": "Rajshahi",
-  "image_no": 6,
+  "image_no": "6",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/rajshahi/ru-martyrs-memorial-museum/06-1200.webp",
   "path_thumb": "places/rajshahi/ru-martyrs-memorial-museum/06-600.webp",
@@ -12382,8 +12382,8 @@
   "credit": "Imran Ahmed",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Smrity_71_-_RU_-_1.JPG",
   "alt_bn": "শহীদ স্মৃতি সংগ্রহশালা",
-  "width": 1200,
-  "height": 800
+  "width": "1200",
+  "height": "800"
  },
  {
   "entry_id": "p001178",
@@ -13088,6 +13088,50 @@
   "alt_bn": "শিশু পার্ক",
   "width": "1200",
   "height": "675"
+ },
+ {
+  "entry_id": "p002406",
+  "wp_id": "",
+  "type": "places",
+  "slug": "shyam-sarovar-rajshahi",
+  "district": "Rajshahi",
+  "division": "Rajshahi",
+  "image_no": 1,
+  "repo": "Royal-Travel-Guide-Photos-Rajshahi",
+  "path_large": "places/rajshahi/shyam-sarovar-rajshahi/01-1200.webp",
+  "path_thumb": "places/rajshahi/shyam-sarovar-rajshahi/01-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/shyam-sarovar-rajshahi/01-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/shyam-sarovar-rajshahi/01-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Fishing_At_The_Shyam_Sarovar_-_Puthia_Rajbari_Complex_-_Rajshahi_2026-11-01_08983.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY 4.0",
+  "credit": "Gangulybiswarup",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Fishing_At_The_Shyam_Sarovar_-_Puthia_Rajbari_Complex_-_Rajshahi_2026-11-01_08983.jpg",
+  "alt_bn": "শ্যাম সরোবর",
+  "width": 1200,
+  "height": 800
+ },
+ {
+  "entry_id": "p002406",
+  "wp_id": "",
+  "type": "places",
+  "slug": "shyam-sarovar-rajshahi",
+  "district": "Rajshahi",
+  "division": "Rajshahi",
+  "image_no": 2,
+  "repo": "Royal-Travel-Guide-Photos-Rajshahi",
+  "path_large": "places/rajshahi/shyam-sarovar-rajshahi/02-1200.webp",
+  "path_thumb": "places/rajshahi/shyam-sarovar-rajshahi/02-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/shyam-sarovar-rajshahi/02-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/shyam-sarovar-rajshahi/02-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Fishing_At_The_Shyam_Sarovar_-_Puthia_Rajbari_Complex_-_Rajshahi_2026-11-01_08977.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY 4.0",
+  "credit": "Gangulybiswarup",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Fishing_At_The_Shyam_Sarovar_-_Puthia_Rajbari_Complex_-_Rajshahi_2026-11-01_08977.jpg",
+  "alt_bn": "শ্যাম সরোবর",
+  "width": 1200,
+  "height": 800
  },
  {
   "entry_id": "p001364",
@@ -14174,7 +14218,7 @@
   "slug": "muktir-sangram-sirajganj",
   "district": "Sirajganj",
   "division": "Rajshahi",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/sirajganj/muktir-sangram-sirajganj/01-1200.webp",
   "path_thumb": "places/sirajganj/muktir-sangram-sirajganj/01-600.webp",
@@ -14186,8 +14230,8 @@
   "credit": "Jadu Debnath",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%B0_%E0%A6%B8%E0%A6%82%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE_%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF.jpg",
   "alt_bn": "মুক্তির সংগ্রাম",
-  "width": 801,
-  "height": 1200
+  "width": "801",
+  "height": "1200"
  },
  {
   "entry_id": "p002005",
