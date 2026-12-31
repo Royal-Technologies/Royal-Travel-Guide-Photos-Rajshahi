@@ -2266,6 +2266,28 @@
   "height": "675"
  },
  {
+  "entry_id": "p000463",
+  "wp_id": 972,
+  "type": "places",
+  "slug": "mankalir-kund-dhap-bogra",
+  "district": "Bogura",
+  "division": "Rajshahi",
+  "image_no": 1,
+  "repo": "Royal-Travel-Guide-Photos-Rajshahi",
+  "path_large": "places/bogura/mankalir-kund-dhap-bogra/01-1200.webp",
+  "path_thumb": "places/bogura/mankalir-kund-dhap-bogra/01-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/bogura/mankalir-kund-dhap-bogra/01-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/bogura/mankalir-kund-dhap-bogra/01-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%97%E0%A6%A1%E0%A6%BC%E0%A7%87_%E0%A6%89%E0%A6%81%E0%A6%9A%E0%A7%81_%E0%A6%9F%E0%A6%BF%E0%A6%B2%E0%A6%BE%E0%A6%B0_%E0%A6%93%E0%A6%AA%E0%A6%B0_%E0%A6%85%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4_%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%80%E0%A6%B0%E0%A6%95%E0%A7%81%E0%A6%A3%E0%A7%8D%E0%A6%A1_%E0%A6%A7%E0%A6%BE%E0%A6%AA.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Najmul Huda",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%97%E0%A6%A1%E0%A6%BC%E0%A7%87_%E0%A6%89%E0%A6%81%E0%A6%9A%E0%A7%81_%E0%A6%9F%E0%A6%BF%E0%A6%B2%E0%A6%BE%E0%A6%B0_%E0%A6%93%E0%A6%AA%E0%A6%B0_%E0%A6%85%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4_%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%80%E0%A6%B0%E0%A6%95%E0%A7%81%E0%A6%A3%E0%A7%8D%E0%A6%A1_%E0%A6%A7%E0%A6%BE%E0%A6%AA.jpg",
+  "alt_bn": "মানকালীর কুণ্ড",
+  "width": 1200,
+  "height": 800
+ },
+ {
   "entry_id": "p001758",
   "wp_id": "",
   "type": "places",
@@ -13096,7 +13118,7 @@
   "slug": "shyam-sarovar-rajshahi",
   "district": "Rajshahi",
   "division": "Rajshahi",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/rajshahi/shyam-sarovar-rajshahi/01-1200.webp",
   "path_thumb": "places/rajshahi/shyam-sarovar-rajshahi/01-600.webp",
@@ -13108,8 +13130,8 @@
   "credit": "Gangulybiswarup",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Fishing_At_The_Shyam_Sarovar_-_Puthia_Rajbari_Complex_-_Rajshahi_2026-11-01_08983.jpg",
   "alt_bn": "শ্যাম সরোবর",
-  "width": 1200,
-  "height": 800
+  "width": "1200",
+  "height": "800"
  },
  {
   "entry_id": "p002406",
@@ -13118,7 +13140,7 @@
   "slug": "shyam-sarovar-rajshahi",
   "district": "Rajshahi",
   "division": "Rajshahi",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/rajshahi/shyam-sarovar-rajshahi/02-1200.webp",
   "path_thumb": "places/rajshahi/shyam-sarovar-rajshahi/02-600.webp",
@@ -13130,8 +13152,8 @@
   "credit": "Gangulybiswarup",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Fishing_At_The_Shyam_Sarovar_-_Puthia_Rajbari_Complex_-_Rajshahi_2026-11-01_08977.jpg",
   "alt_bn": "শ্যাম সরোবর",
-  "width": 1200,
-  "height": 800
+  "width": "1200",
+  "height": "800"
  },
  {
   "entry_id": "p001364",
